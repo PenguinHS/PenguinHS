@@ -14,5 +14,4 @@ I've been building things for about five years, mostly with **JavaScript** and *
 `JavaScript` `C++` `Swift` `PHP` `MySQL` `HTML/CSS` `Arduino` `Git`
 
 ## Connect
-[LinkedIn](https://www.linkedin.com/in/hrantsafaryan) · [TUMO portfolio](https://portfolio.am.tumo.world/p/w7mrnv2z0q1e8756yqqjkx5pylo864dg)
-
+[LinkedIn](https://www.linkedin.com/in/hrantsafaryan) · [TUMO portfolio](https://portfolio.am.tumo.world/p/w7mrnv2z0q1e8756yqqjkx5pylo864dg) · [Instagram](https://www.instagram.com/hrant_safaryan/)
